@@ -1,3 +1,2 @@
-**HTML5 Learning Database**
+![](http://www.adweek.com/agencyspy/wp-content/uploads/sites/7/2015/09/university-of-phoenix.jpg)**HTML5 Learning Database**
 UOP- Learning Team Wiki
-![](https://javascript.phoenix.edu/te/ux-core/1.10.15/public/images/logo.png)
