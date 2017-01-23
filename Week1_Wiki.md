@@ -1,4 +1,4 @@
-Welcome to Week 1 Wiki test using Github## by,Rudy!
+Hello World, Hello Learning Team!## This is a Learning Database regarding HTML5
 
 
 ![](http://lucasbardella.com/media/lucasbardella/blog/github.jpg)
