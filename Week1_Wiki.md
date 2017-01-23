@@ -1,6 +1,3 @@
-**Hello World, Hello Learning Team!**
-## This is a Learning Database regarding HTML5
-
-
-![](http://lucasbardella.com/media/lucasbardella/blog/github.jpg)
-# 
+**HTML5 Learning Database**
+UOP- Learning Team Wiki
+![](https://javascript.phoenix.edu/te/ux-core/1.10.15/public/images/logo.png)
